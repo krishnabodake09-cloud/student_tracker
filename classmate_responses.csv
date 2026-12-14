@@ -1,0 +1,3 @@
+Timestamp,Student ID or Nickname (it will be seen by you only),Entry Date(date when you are filling this form),1. Study Hours (enter a number like 3.5),2. Exam Subject (select None if no exam),Marks Obtained (leave blank if no exam),Maximum Marks (leave blank if no exam),3. Current Weight in kg (leave blank if not weighed),4. Sleep Hours last night (enter a number like 7.0),"5. Mood Score (1 = Low/Stressed, 10 = Great/Focused)"
+15/12/2026 02:06:10,Timepass,15/12/2026,7.4,None,,,40,4,8
+15/12/2026 02:07:00,Timepass,16/12/2026,7.9,Mathematics,40,50,50,6,5

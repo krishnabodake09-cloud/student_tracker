@@ -1,0 +1,7 @@
+date,student_id,study_hours,subject,marks,max_marks,weight_kg,sleep_hours,mood_score
+2026-12-15,TIMEPASS,7.4,,,,40.0,4.0,8
+2026-12-16,TIMEPASS,7.9,Mathematics,40.0,50.0,50.0,6.0,5
+2026-12-15,DYHFJH,16.0,,,,32.0,7.0,7
+2026-12-15,JHFIUI,3.0,Mathematics,,,,7.0,7
+2026-12-12,CBA,3.0,Physics,50.0,50.0,,7.0,7
+2026-12-23,ABC,5.5,Physics,32.0,40.0,43.0,3.0,5
